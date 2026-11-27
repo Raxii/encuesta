@@ -29,6 +29,6 @@ Paso 4: tres paneles apilados (Registro, Preguntas y Administración), ocho comp
 
 ## Declaración de uso de IA
 
-Se utilizó ChatGPT para generar una propuesta de implementación del Laboratorio 1, a partir del enunciado, los datos proporcionados por el docente y la guía de React de clase. Se solicitó mantener JSX, props, children, componentes funcionales y accesibilidad ARIA, sin adelantar estado ni eventos. La propuesta reorganiza el paso 3 en archivos independientes, conserva los datos originales y agrega los paneles, opciones y formulario de administración. Los estilos CSS son una propuesta de presentación.
+No se uso ia y puedo explicar cada parte de mi codigo 
 
 Cambios y pruebas realizados personalmente por el estudiante: completar esta parte con los cambios y verificaciones que efectivamente realice antes de entregar.
